@@ -1,1 +1,40 @@
-{"applinks":{"details":[{"appIDs":["F273UD9BVC.roni.heikkinen.GlassesPreview3-0"],"components":[{"/":"/wearables"},{"/":"/wearables/*"}]}]}}
+{
+    "applinks": {
+        "details": [
+            {
+                "appIDs": [
+                    "F273UD9BVC.roni.heikkinen.GlassesPreview3-0"
+                ],
+                "components": [
+                    {
+                        "/": "/wearables"
+                    },
+                    {
+                        "/": "/wearables/*"
+                    }
+                ]
+            },
+            {
+                "appIDs": [
+                    "F273UD9BVC.roni.heikkinen.SiteSight"
+                ],
+                "components": [
+                    {
+                        "/": "/sitesight/privacy*",
+                        "exclude": true
+                    },
+                    {
+                        "/": "/sitesight/terms*",
+                        "exclude": true
+                    },
+                    {
+                        "/": "/sitesight"
+                    },
+                    {
+                        "/": "/sitesight/*"
+                    }
+                ]
+            }
+        ]
+    }
+}
